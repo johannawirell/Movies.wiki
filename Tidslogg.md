@@ -6,3 +6,4 @@
 | Skapa React applikation med basic index            |   30 min    | 2022-11-21  |
 | Skapa layout + routes                              |   60 min    | 2022-11-21  |
 | Navbar                                             |   60 min    | 2022-11-22  |
+| Layout movies                                      |   15 min    | 2022-11-22  |
