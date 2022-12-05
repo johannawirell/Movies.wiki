@@ -7,3 +7,4 @@
 | Skapa layout + routes                              |   60 min    | 2022-11-21  |
 | Navbar                                             |   60 min    | 2022-11-22  |
 | Layout movies                                      |   15 min    | 2022-11-22  |
+| Fetch movies and images                            |   60 min    | 2022-12-05  |
