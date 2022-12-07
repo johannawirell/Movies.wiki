@@ -9,3 +9,4 @@
 | Layout movies                                      |   15 min    | 2022-11-22  |
 | Fetch movies and images                            |   60 min    | 2022-12-05  |
 | Scroll movies                                      |   45 min    | 2022-12-06  |
+| Movie page with info                               |   2 h       | 2022-12-07  |
