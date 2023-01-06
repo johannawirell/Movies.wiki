@@ -10,3 +10,4 @@
 | Fetch movies and images                            |   60 min    | 2022-12-05  |
 | Scroll movies                                      |   45 min    | 2022-12-06  |
 | Movie page with info                               |   2 h       | 2022-12-07  |
+| Börjat skapa en sökfunktion                        |   4 h       | 2023-01-06  |
