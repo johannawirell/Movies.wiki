@@ -12,3 +12,4 @@
 | Movie page with info                               |   2 h       | 2022-12-07  |
 | Börjat skapa en sökfunktion                        |   4 h       | 2023-01-06  |
 | Sökfunktion klar                                   |   1 h       | 2023-01-09  |
+| Trailer                                            |   20 min    | 2023-01-09  |
