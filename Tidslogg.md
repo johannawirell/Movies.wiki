@@ -11,3 +11,4 @@
 | Scroll movies                                      |   45 min    | 2022-12-06  |
 | Movie page with info                               |   2 h       | 2022-12-07  |
 | Börjat skapa en sökfunktion                        |   4 h       | 2023-01-06  |
+| Sökfunktion klar                                   |   1 h       | 2023-01-09  |
