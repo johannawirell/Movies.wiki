@@ -16,3 +16,4 @@
 | Sort                                               |   1 h       | 2023-02-07  |
 | Discover                                           |   2 h       | 2023-02-07  |
 | Fixa till sökfunktion                              |   1 h       | 2023-02-07  |
+| Sortfunktion                                       |   2 h       | 2023-02-14  |
